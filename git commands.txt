@@ -1,0 +1,25 @@
+
+git init
+
+git clone <repository_url>
+
+git status
+
+git add <file_name>
+
+git add .
+
+git commit -m "Your commit message"
+
+git log
+
+git branch <branch_name>
+
+git checkout <branch_name>
+
+git switch <branch_name>
+
+
+git merge <branch_name>
+
+git push origin <branch_name>
